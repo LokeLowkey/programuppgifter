@@ -4,13 +4,27 @@ undantag = "cx "
 def översättning(text):
     resultat = ""
     for tecken in text:
-        if tecken not in vokaler:
-            if tecken in undantag:
-                if tecken == "c":
-                    resultat += "kok"
-                elif tecken == "x":
+        if tecken.lower() not in vokaler:
+            if tecken.lower() in undantag:
+                if tecken.lower() == "c":
+                    val=input("Vill du att C ska vara som ett K eller som ett S? [k/s] ")
+                    while True:
+                        if val == "s":
+                            resultat += "sos"
+                            break
+                        elif val == "k":
+                            resultat += "kok"
+                            break
+                        else:
+                            print("Välj ett av alternativen tack.")
+                            continue
+                   
+                elif tecken.lower() == "x":
                     resultat += "koksos"
-            resultat += tecken + "o" + tecken.lower() #så att det kan t.ex. bli Kok, inte KoK
+                elif tecken == " ":
+                    resultat += " "
+            else:
+                resultat += tecken + "o" + tecken.lower() #så att det kan t.ex. bli Kok, inte KoK
         else:
             resultat += tecken
 
