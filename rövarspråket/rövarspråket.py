@@ -7,8 +7,8 @@ def översättning(text):
         if tecken.lower() not in vokaler:
             if tecken.lower() in undantag:
                 if tecken.lower() == "c":
-                    val=input("Vill du att C ska vara som ett K eller som ett S? [k/s] ")
                     while True:
+                        val=input("Vill du att C ska vara som ett K eller som ett S? [k/s] ")
                         if val == "s":
                             resultat += "sos"
                             break
