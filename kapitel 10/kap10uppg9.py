@@ -25,5 +25,4 @@ while True:
         resultat = räkna(tal1, tal2, operator)
         print("Svar: ", resultat)
     except ValueError:
-        print("Skriv in siffror.")
-    
+        print("Du har skrivit fel, försök igen.")
